@@ -36,7 +36,7 @@ SKILLS = [
 ]
 import base64
 
-image_path = r"assets\assets\Futuristic Blue Digital Network Background.png"
+image_path = "Futuristic Blue Digital Network Background.png"
 with open(image_path, "rb") as img_file:encoded_image=base64.b64encode(img_file.read()).decode()
 
 st.markdown(
